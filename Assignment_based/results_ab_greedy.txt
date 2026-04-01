@@ -1,0 +1,99 @@
+K2008 - K2008_inst1_n20_m6 - 20664.0 - Feasible - 300.35s - 18358.0
+K2008 - K2008_inst2_n100_m6 - N/A - No Solution - 301.82s - N/A
+K2008 - K2008_inst3_n40_m2 - 5403.999993121997 - Feasible - 300.21s - 2882.0
+K2008 - K2008_inst4_n20_m2 - 1419.0 - Optimal - 0.49s - 1419.0
+K2008 - K2008_inst5_n80_m6 - 125269.0 - Feasible - 301.1s - 79743.0
+K2008 - K2008_inst6_n60_m6 - N/A - No Solution - 301.11s - N/A
+K2008 - K2008_inst7_n80_m4 - N/A - No Solution - 301.46s - N/A
+K2008 - K2008_inst8_n40_m6 - 40054.0 - Feasible - 300.59s - 20791.0
+K2008 - K2008_inst9_n20_m2 - 4402.0 - Optimal - 9.3s - 4402.0
+K2008 - K2008_inst10_n40_m2 - 8191.0 - Optimal - 30.93s - 8191.0
+K2008 - K2008_inst11_n40_m6 - 51770.0 - Feasible - 300.65s - 29407.0
+K2008 - K2008_inst12_n80_m6 - N/A - No Solution - 301.84s - N/A
+K2008 - K2008_inst13_n80_m6 - N/A - No Solution - 301.87s - N/A
+K2008 - K2008_inst14_n100_m4 - 128090.0 - Feasible - 301.49s - 82985.0
+K2008 - K2008_inst15_n20_m4 - 14893.0 - Feasible - 300.11s - 12752.0
+K2008 - K2008_inst16_n80_m2 - N/A - No Solution - 301.28s - N/A
+K2008 - K2008_inst17_n20_m2 - 2105.0 - Optimal - 7.2s - 2105.0
+K2008 - K2008_inst18_n20_m6 - 9106.0 - Optimal - 4.54s - 9106.0
+K2008 - K2008_inst19_n40_m6 - 44958.0 - Feasible - 300.65s - 19893.0
+K2008 - K2008_inst20_n60_m6 - N/A - No Solution - 301.11s - N/A
+K2008 - K2008_inst21_n80_m2 - N/A - No Solution - 301.06s - N/A
+K2008 - K2008_inst22_n20_m6 - 23665.0 - Feasible - 300.22s - 17701.0
+K2008 - K2008_inst23_n80_m4 - 79913.0 - Feasible - 300.78s - 46076.0
+K2008 - K2008_inst24_n40_m2 - 6537.0 - Optimal - 33.95s - 6537.0
+K2008 - K2008_inst25_n60_m4 - 95992.0 - Feasible - 300.83s - 37925.0
+K2008 - K2008_inst26_n100_m10 - N/A - No Solution - 302.16s - N/A
+K2008 - K2008_inst27_n100_m4 - N/A - No Solution - 302.39s - N/A
+K2008 - K2008_inst28_n80_m10 - N/A - No Solution - 302.78s - N/A
+K2008 - K2008_inst29_n20_m10 - 18749.0 - Optimal - 8.57s - 18749.0
+K2008 - K2008_inst30_n100_m2 - 26744.0 - Feasible - 300.78s - 16116.0
+K2008 - K2008_inst31_n100_m6 - N/A - No Solution - 302.8s - N/A
+K2008 - K2008_inst32_n80_m6 - N/A - No Solution - 301.98s - N/A
+K2008 - K2008_inst33_n20_m2 - 5518.0 - Optimal - 40.86s - 5518.0
+K2008u - K2008u_inst1_n120_m4 - 8515.0 - Feasible - 301.8s - 8253.0
+K2008u - K2008u_inst2_n150_m10 - N/A - No Solution - 309.42s - N/A
+K2008u - K2008u_inst3_n150_m4 - N/A - No Solution - 304.78s - N/A
+K2008u - K2008u_inst4_n120_m10 - N/A - No Solution - 306.24s - N/A
+K2008u - K2008u_inst5_n120_m10 - N/A - No Solution - 303.36s - N/A
+K2008u - K2008u_inst6_n150_m6 - N/A - No Solution - 306.73s - N/A
+K2008u - K2008u_inst7_n120_m10 - N/A - No Solution - 306.14s - N/A
+K2008u - K2008u_inst8_n150_m2 - N/A - No Solution - 302.86s - N/A
+K2008u - K2008u_inst9_n120_m4 - 11725.0 - Feasible - 301.67s - 8012.0
+K2008u - K2008u_inst10_n150_m4 - N/A - No Solution - 304.48s - N/A
+K2008u - K2008u_inst11_n150_m4 - N/A - No Solution - 302.52s - N/A
+K2008u - K2008u_inst12_n120_m2 - N/A - No Solution - 302.05s - N/A
+K2008u - K2008u_inst13_n150_m4 - N/A - No Solution - 302.39s - N/A
+K2008u - K2008u_inst14_n120_m2 - N/A - No Solution - 302.04s - N/A
+K2008u - K2008u_inst15_n150_m6 - N/A - No Solution - 303.34s - N/A
+K2008u - K2008u_inst16_n150_m10 - N/A - No Solution - 309.47s - N/A
+K2008u - K2008u_inst17_n150_m2 - N/A - No Solution - 302.94s - N/A
+K2008u - K2008u_inst18_n120_m2 - N/A - No Solution - 302.24s - N/A
+K2008u - K2008u_inst19_n120_m2 - N/A - No Solution - 302.03s - N/A
+K2008u - K2008u_inst20_n150_m4 - N/A - No Solution - 302.41s - N/A
+K2008u - K2008u_inst21_n150_m4 - N/A - No Solution - 304.58s - N/A
+K2008u - K2008u_inst22_n120_m10 - N/A - No Solution - 306.47s - N/A
+K2008u - K2008u_inst23_n150_m6 - N/A - No Solution - 303.34s - N/A
+K2008u - K2008u_inst24_n120_m6 - N/A - No Solution - 302.27s - N/A
+K2008u - K2008u_inst25_n150_m2 - N/A - No Solution - 303.01s - N/A
+K2008u - K2008u_inst26_n120_m2 - 9590.0 - Feasible - 300.99s - 9358.0
+K2008u - K2008u_inst27_n120_m2 - N/A - No Solution - 302.33s - N/A
+K2008u - K2008u_inst28_n120_m2 - 7637.0 - Feasible - 301.54s - 7626.0
+K2008u - K2008u_inst29_n150_m4 - N/A - No Solution - 305.01s - N/A
+K2008u - K2008u_inst30_n120_m6 - N/A - No Solution - 304.11s - N/A
+K2008u - K2008u_inst31_n150_m6 - N/A - No Solution - 306.21s - N/A
+K2008u - K2008u_inst32_n150_m6 - N/A - No Solution - 306.25s - N/A
+K2008u - K2008u_inst33_n150_m6 - N/A - No Solution - 306.22s - N/A
+H2017 - H2017_inst1_n100_m3 - N/A - No Solution - 301.77s - N/A
+H2017 - H2017_inst2_n100_m5 - N/A - No Solution - 302.51s - N/A
+H2017 - H2017_inst3_n100_m3 - N/A - No Solution - 301.81s - N/A
+H2017 - H2017_inst4_n80_m5 - N/A - No Solution - 301.75s - N/A
+H2017 - H2017_inst5_n80_m3 - N/A - No Solution - 301.23s - N/A
+H2017 - H2017_inst6_n80_m5 - N/A - No Solution - 301.89s - N/A
+H2017 - H2017_inst7_n100_m5 - N/A - No Solution - 302.47s - N/A
+H2017 - H2017_inst8_n100_m3 - N/A - No Solution - 301.92s - N/A
+H2017 - H2017_inst9_n80_m5 - N/A - No Solution - 301.71s - N/A
+H2017 - H2017_inst10_n80_m3 - N/A - No Solution - 301.48s - N/A
+H2017 - H2017_inst11_n80_m3 - N/A - No Solution - 301.35s - N/A
+H2017 - H2017_inst12_n80_m5 - N/A - No Solution - 301.83s - N/A
+H2017 - H2017_inst13_n80_m3 - N/A - No Solution - 301.31s - N/A
+H2017 - H2017_inst14_n80_m5 - N/A - No Solution - 301.71s - N/A
+H2017 - H2017_inst15_n80_m5 - N/A - No Solution - 301.69s - N/A
+H2017 - H2017_inst16_n100_m3 - N/A - No Solution - 301.76s - N/A
+H2017 - H2017_inst17_n80_m5 - N/A - No Solution - 302.46s - N/A
+H2017 - H2017_inst18_n100_m5 - N/A - No Solution - 302.49s - N/A
+H2017 - H2017_inst19_n100_m3 - N/A - No Solution - 302.08s - N/A
+H2017 - H2017_inst20_n80_m3 - N/A - No Solution - 301.23s - N/A
+H2017 - H2017_inst21_n80_m3 - N/A - No Solution - 301.27s - N/A
+H2017 - H2017_inst22_n80_m3 - N/A - No Solution - 301.24s - N/A
+H2017 - H2017_inst23_n100_m3 - N/A - No Solution - 301.84s - N/A
+H2017 - H2017_inst24_n80_m3 - N/A - No Solution - 301.28s - N/A
+H2017 - H2017_inst25_n100_m5 - N/A - No Solution - 302.55s - N/A
+H2017 - H2017_inst26_n80_m5 - N/A - No Solution - 301.67s - N/A
+H2017 - H2017_inst27_n100_m3 - N/A - No Solution - 301.86s - N/A
+H2017 - H2017_inst28_n100_m5 - N/A - No Solution - 302.46s - N/A
+H2017 - H2017_inst29_n100_m3 - N/A - No Solution - 301.84s - N/A
+H2017 - H2017_inst30_n80_m3 - N/A - No Solution - 301.14s - N/A
+H2017 - H2017_inst31_n80_m3 - N/A - No Solution - 301.23s - N/A
+H2017 - H2017_inst32_n80_m5 - N/A - No Solution - 302.87s - N/A
+H2017 - H2017_inst33_n100_m3 - N/A - No Solution - 301.79s - N/A
